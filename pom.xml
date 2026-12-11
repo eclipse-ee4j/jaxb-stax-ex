@@ -83,7 +83,7 @@
         <spotbugs.threshold>Low</spotbugs.threshold>
         <spotbugs.version>4.10.5.0</spotbugs.version>
         <activation.version>2.1.4</activation.version>
-        <xml.bind-api.version>4.0.5</xml.bind-api.version>
+        <xml.bind-api.version>4.0.6</xml.bind-api.version>
         <junit.version>4.13.2</junit.version>
 
         <config.dir>${project.basedir}/etc/config</config.dir>
